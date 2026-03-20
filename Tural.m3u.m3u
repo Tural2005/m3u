@@ -1,0 +1,40 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="AZ",AZTV
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+
+#EXTINF:-1 group-title="AZ",İTV
+https://live.itv.az/itv.m3u8
+
+
+#EXTINF:-1 group-title="AZ",Xəzər TV
+https://mydo.canlitvplayer.com/xazer.m3u8?bandwidth=2096&e=1774127444&playlistlength=5&shift=0&sid=coder_53&token=7e4250788497d4df252fd60e020acc4d&user=37076
+
+
+#EXTINF:-1 group-title="AZ",ARB24 TV
+https://yayin2.canlitv.fun/live/arb24.stream/chunklist_w655117002.m3u8?hash=70ce66cddfb2152150fcaafe162bfc3c
+
+#EXTINF:-1 group-title="AZ",ARB TV
+https://yayin2.canlitv.fun/live/arb.stream/chunklist_w538594825.m3u8?hash=70ce66cddfb2152150fcaafe162bfc3c
+
+
+#EXTINF:-1 group-title="AZ",MEDENIYYET TV
+https://yayin2.canlitv.fun/live/medeniyettv.stream/chunklist_w1386156586.m3u8?hash=70ce66cddfb2152150fcaafe162bfc3c
+
+#EXTINF:-1 group-title="AZ",KANAL S
+https://yayin2.canlitv.fun/live/kanals.stream/chunklist_w918804577.m3u8?hash=70ce66cddfb2152150fcaafe162bfc3c
+
+#EXTINF:-1 group-title="AZ",SPACE TV
+https://yayin2.canlitv.fun/live/spacetv.stream/chunklist_w879334352.m3u8?hash=70ce66cddfb2152150fcaafe162bfc3c
+
+
+#EXTINF:-1 group-title="AZ",BAKU TV
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+
+#EXTINF:-1 group-title="AZ",IDMAN TV
+https://str.yodacdn.net/idmantele/tracks-v2a1/mono.ts.m3u8?token=eyJpcCI6IjYyLjIxNy4xNTYuMTQwIiwidWEiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTQ2LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJleHAiOjE3NzQwNDk3NDAsImp0aSI6Ijg0OWQxOGY5ODU2OTU2YmIifQ%3D%3D.uKi5XqWSYV%2Fl8adF9coAU0Ea07g7Q6ZnZZ56++mm%2FCA%3D
+
+
+
+#EXTINF:-1 group-title="AZ",DUNYA TV
+https://yayin2.canlitv.fun/live/dunyatv.stream/chunklist_w1792217866.m3u8?hash=70ce66cddfb2152150fcaafe162bfc3c
